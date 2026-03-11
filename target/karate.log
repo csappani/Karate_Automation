@@ -1,0 +1,1016 @@
+15:52:53.817 [pool-1-thread-4] INFO  com.intuit.karate - The value of env is: null 
+15:52:53.818 [pool-1-thread-5] INFO  com.intuit.karate - The value of env is: null 
+15:52:53.817 [pool-1-thread-3] INFO  com.intuit.karate - The value of env is: null 
+15:52:53.822 [pool-1-thread-1] INFO  com.intuit.karate - The value of env is: null 
+15:52:53.818 [pool-1-thread-2] INFO  com.intuit.karate - The value of env is: null 
+15:52:54.009 [pool-1-thread-1] INFO  com.intuit.karate - [print] Chiran 
+15:52:54.118 [pool-1-thread-1] INFO  com.intuit.karate - The value of env is: null 
+15:52:55.803 [pool-1-thread-5] INFO  com.intuit.karate - [print] 200 
+15:52:55.811 [pool-1-thread-5] INFO  com.intuit.karate - [print] 770 
+15:52:55.826 [pool-1-thread-4] INFO  com.intuit.karate - The value of env is: null 
+15:52:55.827 [pool-1-thread-5] INFO  com.intuit.karate - [print] {
+  "Date": [
+    "Mon, 04 Aug 2025 10:22:55 GMT"
+  ],
+  "Content-Type": [
+    "application/json; charset=utf-8"
+  ],
+  "Transfer-Encoding": [
+    "chunked"
+  ],
+  "Connection": [
+    "keep-alive"
+  ],
+  "Access-Control-Allow-Origin": [
+    "*"
+  ],
+  "Etag": [
+    "W/\"440-ZjsmMKR8P3usr2uJZbOCGCxC3Uw\""
+  ],
+  "Nel": [
+    "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}"
+  ],
+  "Ratelimit-Limit": [
+    "100"
+  ],
+  "Ratelimit-Policy": [
+    "100;w=60"
+  ],
+  "Ratelimit-Remaining": [
+    "98"
+  ],
+  "Ratelimit-Reset": [
+    "60"
+  ],
+  "Referrer-Policy": [
+    "strict-origin-when-cross-origin"
+  ],
+  "Report-To": [
+    "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=CGAhM0TgtCaJkTAoYseDnDsLaRqeO%2BvIYUQVyEdxq28%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1754296993\"}],\"max_age\":3600}"
+  ],
+  "Reporting-Endpoints": [
+    "heroku-nel=\"https://nel.heroku.com/reports?s=CGAhM0TgtCaJkTAoYseDnDsLaRqeO%2BvIYUQVyEdxq28%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1754296993\""
+  ],
+  "Via": [
+    "1.1 heroku-router"
+  ],
+  "X-Content-Type-Options": [
+    "nosniff"
+  ],
+  "X-Frame-Options": [
+    "DENY"
+  ],
+  "X-Request-Id": [
+    "d6b67ed9-85d6-94a8-66dc-d9cfd767afda"
+  ],
+  "X-Xss-Protection": [
+    "1; mode=block"
+  ],
+  "Age": [
+    "5981"
+  ],
+  "Cache-Control": [
+    "max-age=14400"
+  ],
+  "cf-cache-status": [
+    "HIT"
+  ],
+  "Vary": [
+    "Accept-Encoding"
+  ],
+  "Server": [
+    "cloudflare"
+  ],
+  "CF-RAY": [
+    "969d561a1a526f7a-BLR"
+  ],
+  "server-timing": [
+    "cfL4;desc=\"?proto=TCP&rtt=15168&min_rtt=14943&rtt_var=4594&sent=7&recv=8&lost=0&retrans=0&sent_bytes=3105&recv_bytes=815&delivery_rate=235715&cwnd=252&unsent_bytes=0&cid=3c642d74e17d9a65&ts=282&x=0\""
+  ],
+  "Set-Cookie": [
+  ]
+}
+ 
+15:52:55.827 [pool-1-thread-1] INFO  com.intuit.karate - [print] {
+  "page": 1,
+  "per_page": 6,
+  "total": 12,
+  "total_pages": 2,
+  "data": [
+    {
+      "id": 1,
+      "name": "cerulean",
+      "year": 2000,
+      "color": "#98B2D1",
+      "pantone_value": "15-4020"
+    },
+    {
+      "id": 2,
+      "name": "fuchsia rose",
+      "year": 2001,
+      "color": "#C74375",
+      "pantone_value": "17-2031"
+    },
+    {
+      "id": 3,
+      "name": "true red",
+      "year": 2002,
+      "color": "#BF1932",
+      "pantone_value": "19-1664"
+    },
+    {
+      "id": 4,
+      "name": "aqua sky",
+      "year": 2003,
+      "color": "#7BC4C4",
+      "pantone_value": "14-4811"
+    },
+    {
+      "id": 5,
+      "name": "tigerlily",
+      "year": 2004,
+      "color": "#E2583E",
+      "pantone_value": "17-1456"
+    },
+    {
+      "id": 6,
+      "name": "blue turquoise",
+      "year": 2005,
+      "color": "#53B0AE",
+      "pantone_value": "15-5217"
+    }
+  ],
+  "support": {
+    "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+    "text": "Tired of writing endless social media content? Let Content Caddy generate it for you."
+  }
+}
+ 
+15:52:55.835 [pool-1-thread-5] INFO  com.intuit.karate - [print] {
+}
+ 
+15:52:55.858 [pool-1-thread-3] INFO  com.intuit.karate - [print]  
+15:52:55.876 [pool-1-thread-3] INFO  com.intuit.karate - The value of env is: null 
+15:52:55.917 [pool-1-thread-1] INFO  com.intuit.karate - The value of env is: null 
+15:52:55.960 [pool-1-thread-5] INFO  com.intuit.karate - The value of env is: null 
+15:52:56.056 [pool-1-thread-4] INFO  com.intuit.karate - [print] {
+  "page": 2,
+  "per_page": 6,
+  "total": 12,
+  "total_pages": 2,
+  "data": [
+    {
+      "id": 7,
+      "email": "michael.lawson@reqres.in",
+      "first_name": "Michael",
+      "last_name": "Lawson",
+      "avatar": "https://reqres.in/img/faces/7-image.jpg"
+    },
+    {
+      "id": 8,
+      "email": "lindsay.ferguson@reqres.in",
+      "first_name": "Lindsay",
+      "last_name": "Ferguson",
+      "avatar": "https://reqres.in/img/faces/8-image.jpg"
+    },
+    {
+      "id": 9,
+      "email": "tobias.funke@reqres.in",
+      "first_name": "Tobias",
+      "last_name": "Funke",
+      "avatar": "https://reqres.in/img/faces/9-image.jpg"
+    },
+    {
+      "id": 10,
+      "email": "byron.fields@reqres.in",
+      "first_name": "Byron",
+      "last_name": "Fields",
+      "avatar": "https://reqres.in/img/faces/10-image.jpg"
+    },
+    {
+      "id": 11,
+      "email": "george.edwards@reqres.in",
+      "first_name": "George",
+      "last_name": "Edwards",
+      "avatar": "https://reqres.in/img/faces/11-image.jpg"
+    },
+    {
+      "id": 12,
+      "email": "rachel.howell@reqres.in",
+      "first_name": "Rachel",
+      "last_name": "Howell",
+      "avatar": "https://reqres.in/img/faces/12-image.jpg"
+    }
+  ],
+  "support": {
+    "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+    "text": "Tired of writing endless social media content? Let Content Caddy generate it for you."
+  }
+}
+ 
+15:52:56.058 [pool-1-thread-2] ERROR com.intuit.karate - classpath:tests/ConfigDemo1.feature:15
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 1091, url: https://reqres.in/api/default/users%3Fpage=2, response: 
+{}
+classpath:tests/ConfigDemo1.feature:15
+15:52:56.069 [pool-1-thread-4] INFO  com.intuit.karate - The value of env is: null 
+15:52:56.119 [pool-1-thread-2] INFO  com.intuit.karate - The value of env is: null 
+15:52:56.142 [pool-1-thread-5] INFO  com.intuit.karate - [print] {
+  "page": 2,
+  "per_page": 6,
+  "total": 12,
+  "total_pages": 2,
+  "data": [
+    {
+      "id": 7,
+      "email": "michael.lawson@reqres.in",
+      "first_name": "Michael",
+      "last_name": "Lawson",
+      "avatar": "https://reqres.in/img/faces/7-image.jpg"
+    },
+    {
+      "id": 8,
+      "email": "lindsay.ferguson@reqres.in",
+      "first_name": "Lindsay",
+      "last_name": "Ferguson",
+      "avatar": "https://reqres.in/img/faces/8-image.jpg"
+    },
+    {
+      "id": 9,
+      "email": "tobias.funke@reqres.in",
+      "first_name": "Tobias",
+      "last_name": "Funke",
+      "avatar": "https://reqres.in/img/faces/9-image.jpg"
+    },
+    {
+      "id": 10,
+      "email": "byron.fields@reqres.in",
+      "first_name": "Byron",
+      "last_name": "Fields",
+      "avatar": "https://reqres.in/img/faces/10-image.jpg"
+    },
+    {
+      "id": 11,
+      "email": "george.edwards@reqres.in",
+      "first_name": "George",
+      "last_name": "Edwards",
+      "avatar": "https://reqres.in/img/faces/11-image.jpg"
+    },
+    {
+      "id": 12,
+      "email": "rachel.howell@reqres.in",
+      "first_name": "Rachel",
+      "last_name": "Howell",
+      "avatar": "https://reqres.in/img/faces/12-image.jpg"
+    }
+  ],
+  "support": {
+    "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+    "text": "Tired of writing endless social media content? Let Content Caddy generate it for you."
+  }
+}
+ 
+15:52:56.377 [pool-1-thread-5] INFO  com.intuit.karate - The value of env is: null 
+15:52:56.503 [pool-1-thread-5] INFO  com.intuit.karate - [print] D:\Projects\Karate_Automation 
+15:52:56.617 [pool-1-thread-5] INFO  com.intuit.karate - [print] D:\Projects\Karate_Automation//src//test//java//data//request1.json 
+15:52:56.697 [pool-1-thread-5] ERROR com.intuit.karate - classpath:tests/Post.feature:52
+And def requestBody = read(filePath)
+js failed:
+>>>>
+01: read(filePath)
+<<<<
+org.graalvm.polyglot.PolyglotException: java.io.FileNotFoundException: D:\Projects\Karate_Automation\target\test-classes\tests\D:\Projects\Karate_Automation\src\test\java\data\request1.json (The filename, directory name, or volume label syntax is incorrect)
+- com.intuit.karate.resource.FileResource.getStream(FileResource.java:98)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsStream(ScenarioFileReader.java:99)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsString(ScenarioFileReader.java:95)
+- com.intuit.karate.core.ScenarioFileReader.readFile(ScenarioFileReader.java:54)
+- com.intuit.karate.core.ScenarioEngine.lambda$new$0(ScenarioEngine.java:124)
+- <js>.:program(Unnamed:1)
+
+classpath:tests/Post.feature:52
+15:52:56.719 [pool-1-thread-5] INFO  com.intuit.karate - The value of env is: null 
+15:52:56.915 [pool-1-thread-3] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "Software",
+  "id": "571",
+  "createdAt": "2025-08-04T10:22:56.244Z"
+}
+ 
+15:52:56.924 [pool-1-thread-3] INFO  com.intuit.karate - The value of env is: null 
+15:52:57.004 [pool-1-thread-1] INFO  com.intuit.karate - [print] {
+  "name": "Chiran",
+  "job": "teacher",
+  "id": "851",
+  "createdAt": "2025-08-04T10:22:56.341Z"
+}
+ 
+15:52:57.019 [pool-1-thread-2] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "Software",
+  "id": "541",
+  "createdAt": "2025-08-04T10:22:56.344Z"
+}
+ 
+15:52:57.022 [pool-1-thread-4] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "Software",
+  "id": "345",
+  "createdAt": "2025-08-04T10:22:56.342Z"
+}
+ 
+15:52:57.028 [pool-1-thread-1] INFO  com.intuit.karate - The value of env is: null 
+15:52:57.032 [pool-1-thread-1] INFO  com.intuit.karate - [print] I am inside sample feature 
+15:52:57.042 [pool-1-thread-4] INFO  com.intuit.karate - The value of env is: null 
+15:52:57.045 [pool-1-thread-4] INFO  com.intuit.karate - [print] I am inside 2nd Test 
+15:52:57.186 [pool-1-thread-5] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "engineer",
+  "id": "419",
+  "createdAt": "2025-08-04T10:22:56.520Z"
+}
+ 
+15:52:57.189 [pool-1-thread-3] ERROR com.intuit.karate - classpath:tests/PutRequest.feature:7
+Then status 200
+status code was: 401, expected: 200, response time in milliseconds: 250, url: https://reqres.in/api/users/2, response: 
+{"error":"Missing API key"}
+classpath:tests/PutRequest.feature:7
+15:52:58.292 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 7 (6 remaining) classpath:tests/ConfigDemo1.feature
+15:52:58.639 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 7 (5 remaining) classpath:tests/DeleteApiRequest.feature
+15:52:58.802 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 3 of 7 (4 remaining) classpath:tests/FirstTest.feature
+15:52:59.251 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 4 of 7 (3 remaining) classpath:tests/Get.feature
+15:52:59.769 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 5 of 7 (2 remaining) classpath:tests/Post.feature
+15:52:59.876 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<fail>> feature 6 of 7 (1 remaining) classpath:tests/PutRequest.feature
+15:52:59.952 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 7 of 7 (0 remaining) classpath:tests/sample.feature
+15:54:57.065 [main] INFO  com.intuit.karate - The value of env is: null 
+15:54:57.371 [main] INFO  com.intuit.karate - [print] Chiran 
+15:54:57.437 [main] INFO  com.intuit.karate - The value of env is: null 
+15:54:59.407 [main] ERROR com.intuit.karate - classpath:tests/ConfigDemo1.feature:15
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 900, url: https://reqres.in/api/default/users%3Fpage=2, response: 
+{}
+classpath:tests/ConfigDemo1.feature:15
+15:55:01.419 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:01.948 [main] INFO  com.intuit.karate - [print]  
+15:55:02.290 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:02.640 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:02.770 [main] INFO  com.intuit.karate - [print] 200 
+15:55:02.775 [main] INFO  com.intuit.karate - [print] 112 
+15:55:02.790 [main] INFO  com.intuit.karate - [print] {
+  "Date": [
+    "Mon, 04 Aug 2025 10:25:02 GMT"
+  ],
+  "Content-Type": [
+    "application/json; charset=utf-8"
+  ],
+  "Transfer-Encoding": [
+    "chunked"
+  ],
+  "Connection": [
+    "keep-alive"
+  ],
+  "Access-Control-Allow-Origin": [
+    "*"
+  ],
+  "Etag": [
+    "W/\"440-ZjsmMKR8P3usr2uJZbOCGCxC3Uw\""
+  ],
+  "Nel": [
+    "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}"
+  ],
+  "Ratelimit-Limit": [
+    "100"
+  ],
+  "Ratelimit-Policy": [
+    "100;w=60"
+  ],
+  "Ratelimit-Remaining": [
+    "98"
+  ],
+  "Ratelimit-Reset": [
+    "60"
+  ],
+  "Referrer-Policy": [
+    "strict-origin-when-cross-origin"
+  ],
+  "Report-To": [
+    "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=CGAhM0TgtCaJkTAoYseDnDsLaRqeO%2BvIYUQVyEdxq28%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1754296993\"}],\"max_age\":3600}"
+  ],
+  "Reporting-Endpoints": [
+    "heroku-nel=\"https://nel.heroku.com/reports?s=CGAhM0TgtCaJkTAoYseDnDsLaRqeO%2BvIYUQVyEdxq28%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1754296993\""
+  ],
+  "Via": [
+    "1.1 heroku-router"
+  ],
+  "X-Content-Type-Options": [
+    "nosniff"
+  ],
+  "X-Frame-Options": [
+    "DENY"
+  ],
+  "X-Request-Id": [
+    "d6b67ed9-85d6-94a8-66dc-d9cfd767afda"
+  ],
+  "X-Xss-Protection": [
+    "1; mode=block"
+  ],
+  "Age": [
+    "6109"
+  ],
+  "Cache-Control": [
+    "max-age=14400"
+  ],
+  "cf-cache-status": [
+    "HIT"
+  ],
+  "Vary": [
+    "Accept-Encoding"
+  ],
+  "Server": [
+    "cloudflare"
+  ],
+  "CF-RAY": [
+    "969d59345cc9a403-BLR"
+  ],
+  "server-timing": [
+    "cfL4;desc=\"?proto=TCP&rtt=15257&min_rtt=14429&rtt_var=7068&sent=3&recv=6&lost=0&retrans=0&sent_bytes=219&recv_bytes=1070&delivery_rate=59354&cwnd=250&unsent_bytes=0&cid=fd89cc6466612c8c&ts=68&x=0\""
+  ],
+  "Set-Cookie": [
+  ]
+}
+ 
+15:55:02.798 [main] INFO  com.intuit.karate - [print] {
+}
+ 
+15:55:02.809 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:02.928 [main] INFO  com.intuit.karate - [print] {
+  "page": 1,
+  "per_page": 6,
+  "total": 12,
+  "total_pages": 2,
+  "data": [
+    {
+      "id": 1,
+      "name": "cerulean",
+      "year": 2000,
+      "color": "#98B2D1",
+      "pantone_value": "15-4020"
+    },
+    {
+      "id": 2,
+      "name": "fuchsia rose",
+      "year": 2001,
+      "color": "#C74375",
+      "pantone_value": "17-2031"
+    },
+    {
+      "id": 3,
+      "name": "true red",
+      "year": 2002,
+      "color": "#BF1932",
+      "pantone_value": "19-1664"
+    },
+    {
+      "id": 4,
+      "name": "aqua sky",
+      "year": 2003,
+      "color": "#7BC4C4",
+      "pantone_value": "14-4811"
+    },
+    {
+      "id": 5,
+      "name": "tigerlily",
+      "year": 2004,
+      "color": "#E2583E",
+      "pantone_value": "17-1456"
+    },
+    {
+      "id": 6,
+      "name": "blue turquoise",
+      "year": 2005,
+      "color": "#53B0AE",
+      "pantone_value": "15-5217"
+    }
+  ],
+  "support": {
+    "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+    "text": "Tired of writing endless social media content? Let Content Caddy generate it for you."
+  }
+}
+ 
+15:55:02.940 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:03.081 [main] INFO  com.intuit.karate - [print] {
+  "page": 2,
+  "per_page": 6,
+  "total": 12,
+  "total_pages": 2,
+  "data": [
+    {
+      "id": 7,
+      "email": "michael.lawson@reqres.in",
+      "first_name": "Michael",
+      "last_name": "Lawson",
+      "avatar": "https://reqres.in/img/faces/7-image.jpg"
+    },
+    {
+      "id": 8,
+      "email": "lindsay.ferguson@reqres.in",
+      "first_name": "Lindsay",
+      "last_name": "Ferguson",
+      "avatar": "https://reqres.in/img/faces/8-image.jpg"
+    },
+    {
+      "id": 9,
+      "email": "tobias.funke@reqres.in",
+      "first_name": "Tobias",
+      "last_name": "Funke",
+      "avatar": "https://reqres.in/img/faces/9-image.jpg"
+    },
+    {
+      "id": 10,
+      "email": "byron.fields@reqres.in",
+      "first_name": "Byron",
+      "last_name": "Fields",
+      "avatar": "https://reqres.in/img/faces/10-image.jpg"
+    },
+    {
+      "id": 11,
+      "email": "george.edwards@reqres.in",
+      "first_name": "George",
+      "last_name": "Edwards",
+      "avatar": "https://reqres.in/img/faces/11-image.jpg"
+    },
+    {
+      "id": 12,
+      "email": "rachel.howell@reqres.in",
+      "first_name": "Rachel",
+      "last_name": "Howell",
+      "avatar": "https://reqres.in/img/faces/12-image.jpg"
+    }
+  ],
+  "support": {
+    "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+    "text": "Tired of writing endless social media content? Let Content Caddy generate it for you."
+  }
+}
+ 
+15:55:03.113 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:03.230 [main] INFO  com.intuit.karate - [print] {
+  "page": 2,
+  "per_page": 6,
+  "total": 12,
+  "total_pages": 2,
+  "data": [
+    {
+      "id": 7,
+      "email": "michael.lawson@reqres.in",
+      "first_name": "Michael",
+      "last_name": "Lawson",
+      "avatar": "https://reqres.in/img/faces/7-image.jpg"
+    },
+    {
+      "id": 8,
+      "email": "lindsay.ferguson@reqres.in",
+      "first_name": "Lindsay",
+      "last_name": "Ferguson",
+      "avatar": "https://reqres.in/img/faces/8-image.jpg"
+    },
+    {
+      "id": 9,
+      "email": "tobias.funke@reqres.in",
+      "first_name": "Tobias",
+      "last_name": "Funke",
+      "avatar": "https://reqres.in/img/faces/9-image.jpg"
+    },
+    {
+      "id": 10,
+      "email": "byron.fields@reqres.in",
+      "first_name": "Byron",
+      "last_name": "Fields",
+      "avatar": "https://reqres.in/img/faces/10-image.jpg"
+    },
+    {
+      "id": 11,
+      "email": "george.edwards@reqres.in",
+      "first_name": "George",
+      "last_name": "Edwards",
+      "avatar": "https://reqres.in/img/faces/11-image.jpg"
+    },
+    {
+      "id": 12,
+      "email": "rachel.howell@reqres.in",
+      "first_name": "Rachel",
+      "last_name": "Howell",
+      "avatar": "https://reqres.in/img/faces/12-image.jpg"
+    }
+  ],
+  "support": {
+    "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+    "text": "Tired of writing endless social media content? Let Content Caddy generate it for you."
+  }
+}
+ 
+15:55:04.064 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:04.635 [main] INFO  com.intuit.karate - [print] {
+  "name": "Chiran",
+  "job": "teacher",
+  "id": "969",
+  "createdAt": "2025-08-04T10:25:03.964Z"
+}
+ 
+15:55:04.648 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:05.055 [main] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "Software",
+  "id": "350",
+  "createdAt": "2025-08-04T10:25:04.390Z"
+}
+ 
+15:55:05.065 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:05.332 [main] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "Software",
+  "id": "739",
+  "createdAt": "2025-08-04T10:25:04.666Z"
+}
+ 
+15:55:05.342 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:05.602 [main] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "Software",
+  "id": "588",
+  "createdAt": "2025-08-04T10:25:04.937Z"
+}
+ 
+15:55:05.614 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:05.629 [main] INFO  com.intuit.karate - [print] D:\Projects\Karate_Automation 
+15:55:05.633 [main] INFO  com.intuit.karate - [print] D:\Projects\Karate_Automation//src//test//java//data//request1.json 
+15:55:05.664 [main] ERROR com.intuit.karate - classpath:tests/Post.feature:52
+And def requestBody = read(filePath)
+js failed:
+>>>>
+01: read(filePath)
+<<<<
+org.graalvm.polyglot.PolyglotException: java.io.FileNotFoundException: D:\Projects\Karate_Automation\target\test-classes\tests\D:\Projects\Karate_Automation\src\test\java\data\request1.json (The filename, directory name, or volume label syntax is incorrect)
+- com.intuit.karate.resource.FileResource.getStream(FileResource.java:98)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsStream(ScenarioFileReader.java:99)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsString(ScenarioFileReader.java:95)
+- com.intuit.karate.core.ScenarioFileReader.readFile(ScenarioFileReader.java:54)
+- com.intuit.karate.core.ScenarioEngine.lambda$new$0(ScenarioEngine.java:124)
+- <js>.:program(Unnamed:1)
+
+classpath:tests/Post.feature:52
+15:55:05.677 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:06.130 [main] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "engineer",
+  "id": "699",
+  "createdAt": "2025-08-04T10:25:05.476Z"
+}
+ 
+15:55:06.902 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:07.134 [main] ERROR com.intuit.karate - classpath:tests/PutRequest.feature:7
+Then status 200
+status code was: 401, expected: 200, response time in milliseconds: 209, url: https://reqres.in/api/users/2, response: 
+{"error":"Missing API key"}
+classpath:tests/PutRequest.feature:7
+15:55:07.336 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:07.347 [main] INFO  com.intuit.karate - [print] I am inside sample feature 
+15:55:07.356 [main] INFO  com.intuit.karate - The value of env is: null 
+15:55:07.362 [main] INFO  com.intuit.karate - [print] I am inside 2nd Test 
+16:19:24.637 [main] INFO  com.intuit.karate.Runner - using system property 'karate.env': qa
+16:19:27.008 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:27.129 [main] INFO  com.intuit.karate - [print] Chiran 
+16:19:27.188 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:28.798 [main] ERROR com.intuit.karate - classpath:tests/ConfigDemo1.feature:15
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 900, url: https://reqres.in/api/qa/users%3Fpage=2, response: 
+{}
+classpath:tests/ConfigDemo1.feature:15
+16:19:30.127 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:30.561 [main] INFO  com.intuit.karate - [print]  
+16:19:30.816 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:31.113 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:31.256 [main] INFO  com.intuit.karate - [print] 200 
+16:19:31.266 [main] INFO  com.intuit.karate - [print] 107 
+16:19:31.272 [main] INFO  com.intuit.karate - [print] {
+  "Date": [
+    "Mon, 04 Aug 2025 10:49:30 GMT"
+  ],
+  "Content-Type": [
+    "application/json; charset=utf-8"
+  ],
+  "Transfer-Encoding": [
+    "chunked"
+  ],
+  "Connection": [
+    "keep-alive"
+  ],
+  "Access-Control-Allow-Origin": [
+    "*"
+  ],
+  "etag": [
+    "W/\"440-ZjsmMKR8P3usr2uJZbOCGCxC3Uw\""
+  ],
+  "Nel": [
+    "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}"
+  ],
+  "Ratelimit-Limit": [
+    "100"
+  ],
+  "Ratelimit-Policy": [
+    "100;w=60"
+  ],
+  "Ratelimit-Remaining": [
+    "98"
+  ],
+  "Ratelimit-Reset": [
+    "60"
+  ],
+  "Referrer-Policy": [
+    "strict-origin-when-cross-origin"
+  ],
+  "Report-To": [
+    "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=CGAhM0TgtCaJkTAoYseDnDsLaRqeO%2BvIYUQVyEdxq28%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1754296993\"}],\"max_age\":3600}"
+  ],
+  "Reporting-Endpoints": [
+    "heroku-nel=\"https://nel.heroku.com/reports?s=CGAhM0TgtCaJkTAoYseDnDsLaRqeO%2BvIYUQVyEdxq28%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1754296993\""
+  ],
+  "Via": [
+    "1.1 heroku-router"
+  ],
+  "X-Content-Type-Options": [
+    "nosniff"
+  ],
+  "X-Frame-Options": [
+    "DENY"
+  ],
+  "X-Request-Id": [
+    "d6b67ed9-85d6-94a8-66dc-d9cfd767afda"
+  ],
+  "X-Xss-Protection": [
+    "1; mode=block"
+  ],
+  "Age": [
+    "305"
+  ],
+  "Cache-Control": [
+    "max-age=14400"
+  ],
+  "cf-cache-status": [
+    "HIT"
+  ],
+  "Vary": [
+    "Accept-Encoding"
+  ],
+  "Server": [
+    "cloudflare"
+  ],
+  "CF-RAY": [
+    "969d7d0e5af9a9c3-BLR"
+  ],
+  "server-timing": [
+    "cfL4;desc=\"?proto=TCP&rtt=15514&min_rtt=14884&rtt_var=6842&sent=3&recv=6&lost=0&retrans=0&sent_bytes=219&recv_bytes=1102&delivery_rate=62722&cwnd=250&unsent_bytes=0&cid=56c96028f3149aa7&ts=49&x=0\""
+  ],
+  "Set-Cookie": [
+  ]
+}
+ 
+16:19:31.277 [main] INFO  com.intuit.karate - [print] {
+}
+ 
+16:19:31.294 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:31.409 [main] INFO  com.intuit.karate - [print] {
+  "page": 1,
+  "per_page": 6,
+  "total": 12,
+  "total_pages": 2,
+  "data": [
+    {
+      "id": 1,
+      "name": "cerulean",
+      "year": 2000,
+      "color": "#98B2D1",
+      "pantone_value": "15-4020"
+    },
+    {
+      "id": 2,
+      "name": "fuchsia rose",
+      "year": 2001,
+      "color": "#C74375",
+      "pantone_value": "17-2031"
+    },
+    {
+      "id": 3,
+      "name": "true red",
+      "year": 2002,
+      "color": "#BF1932",
+      "pantone_value": "19-1664"
+    },
+    {
+      "id": 4,
+      "name": "aqua sky",
+      "year": 2003,
+      "color": "#7BC4C4",
+      "pantone_value": "14-4811"
+    },
+    {
+      "id": 5,
+      "name": "tigerlily",
+      "year": 2004,
+      "color": "#E2583E",
+      "pantone_value": "17-1456"
+    },
+    {
+      "id": 6,
+      "name": "blue turquoise",
+      "year": 2005,
+      "color": "#53B0AE",
+      "pantone_value": "15-5217"
+    }
+  ],
+  "support": {
+    "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+    "text": "Tired of writing endless social media content? Let Content Caddy generate it for you."
+  }
+}
+ 
+16:19:31.428 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:31.646 [main] INFO  com.intuit.karate - [print] {
+  "page": 2,
+  "per_page": 6,
+  "total": 12,
+  "total_pages": 2,
+  "data": [
+    {
+      "id": 7,
+      "email": "michael.lawson@reqres.in",
+      "first_name": "Michael",
+      "last_name": "Lawson",
+      "avatar": "https://reqres.in/img/faces/7-image.jpg"
+    },
+    {
+      "id": 8,
+      "email": "lindsay.ferguson@reqres.in",
+      "first_name": "Lindsay",
+      "last_name": "Ferguson",
+      "avatar": "https://reqres.in/img/faces/8-image.jpg"
+    },
+    {
+      "id": 9,
+      "email": "tobias.funke@reqres.in",
+      "first_name": "Tobias",
+      "last_name": "Funke",
+      "avatar": "https://reqres.in/img/faces/9-image.jpg"
+    },
+    {
+      "id": 10,
+      "email": "byron.fields@reqres.in",
+      "first_name": "Byron",
+      "last_name": "Fields",
+      "avatar": "https://reqres.in/img/faces/10-image.jpg"
+    },
+    {
+      "id": 11,
+      "email": "george.edwards@reqres.in",
+      "first_name": "George",
+      "last_name": "Edwards",
+      "avatar": "https://reqres.in/img/faces/11-image.jpg"
+    },
+    {
+      "id": 12,
+      "email": "rachel.howell@reqres.in",
+      "first_name": "Rachel",
+      "last_name": "Howell",
+      "avatar": "https://reqres.in/img/faces/12-image.jpg"
+    }
+  ],
+  "support": {
+    "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+    "text": "Tired of writing endless social media content? Let Content Caddy generate it for you."
+  }
+}
+ 
+16:19:31.660 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:31.749 [main] INFO  com.intuit.karate - [print] {
+  "page": 2,
+  "per_page": 6,
+  "total": 12,
+  "total_pages": 2,
+  "data": [
+    {
+      "id": 7,
+      "email": "michael.lawson@reqres.in",
+      "first_name": "Michael",
+      "last_name": "Lawson",
+      "avatar": "https://reqres.in/img/faces/7-image.jpg"
+    },
+    {
+      "id": 8,
+      "email": "lindsay.ferguson@reqres.in",
+      "first_name": "Lindsay",
+      "last_name": "Ferguson",
+      "avatar": "https://reqres.in/img/faces/8-image.jpg"
+    },
+    {
+      "id": 9,
+      "email": "tobias.funke@reqres.in",
+      "first_name": "Tobias",
+      "last_name": "Funke",
+      "avatar": "https://reqres.in/img/faces/9-image.jpg"
+    },
+    {
+      "id": 10,
+      "email": "byron.fields@reqres.in",
+      "first_name": "Byron",
+      "last_name": "Fields",
+      "avatar": "https://reqres.in/img/faces/10-image.jpg"
+    },
+    {
+      "id": 11,
+      "email": "george.edwards@reqres.in",
+      "first_name": "George",
+      "last_name": "Edwards",
+      "avatar": "https://reqres.in/img/faces/11-image.jpg"
+    },
+    {
+      "id": 12,
+      "email": "rachel.howell@reqres.in",
+      "first_name": "Rachel",
+      "last_name": "Howell",
+      "avatar": "https://reqres.in/img/faces/12-image.jpg"
+    }
+  ],
+  "support": {
+    "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+    "text": "Tired of writing endless social media content? Let Content Caddy generate it for you."
+  }
+}
+ 
+16:19:32.515 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:32.919 [main] INFO  com.intuit.karate - [print] {
+  "name": "Chiran",
+  "job": "teacher",
+  "id": "304",
+  "createdAt": "2025-08-04T10:49:32.286Z"
+}
+ 
+16:19:32.930 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:33.312 [main] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "Software",
+  "id": "186",
+  "createdAt": "2025-08-04T10:49:32.674Z"
+}
+ 
+16:19:33.321 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:33.558 [main] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "Software",
+  "id": "710",
+  "createdAt": "2025-08-04T10:49:32.925Z"
+}
+ 
+16:19:33.568 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:33.951 [main] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "Software",
+  "id": "895",
+  "createdAt": "2025-08-04T10:49:33.315Z"
+}
+ 
+16:19:33.968 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:33.985 [main] INFO  com.intuit.karate - [print] D:\Projects\Karate_Automation 
+16:19:33.993 [main] INFO  com.intuit.karate - [print] D:\Projects\Karate_Automation//src//test//java//data//request1.json 
+16:19:34.015 [main] ERROR com.intuit.karate - classpath:tests/Post.feature:52
+And def requestBody = read(filePath)
+js failed:
+>>>>
+01: read(filePath)
+<<<<
+org.graalvm.polyglot.PolyglotException: java.io.FileNotFoundException: D:\Projects\Karate_Automation\target\test-classes\tests\D:\Projects\Karate_Automation\src\test\java\data\request1.json (The filename, directory name, or volume label syntax is incorrect)
+- com.intuit.karate.resource.FileResource.getStream(FileResource.java:98)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsStream(ScenarioFileReader.java:99)
+- com.intuit.karate.core.ScenarioFileReader.readFileAsString(ScenarioFileReader.java:95)
+- com.intuit.karate.core.ScenarioFileReader.readFile(ScenarioFileReader.java:54)
+- com.intuit.karate.core.ScenarioEngine.lambda$new$0(ScenarioEngine.java:124)
+- <js>.:program(Unnamed:1)
+
+classpath:tests/Post.feature:52
+16:19:34.025 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:34.257 [main] INFO  com.intuit.karate - [print] {
+  "name": "Jeevi",
+  "job": "engineer",
+  "id": "807",
+  "createdAt": "2025-08-04T10:49:33.618Z"
+}
+ 
+16:19:34.830 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:35.045 [main] ERROR com.intuit.karate - classpath:tests/PutRequest.feature:7
+Then status 200
+status code was: 401, expected: 200, response time in milliseconds: 205, url: https://reqres.in/api/users/2, response: 
+{"error":"Missing API key"}
+classpath:tests/PutRequest.feature:7
+16:19:35.184 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:35.190 [main] INFO  com.intuit.karate - [print] I am inside sample feature 
+16:19:35.200 [main] INFO  com.intuit.karate - The value of env is: qa 
+16:19:35.208 [main] INFO  com.intuit.karate - [print] I am inside 2nd Test 
